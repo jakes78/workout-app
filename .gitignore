@@ -1,0 +1,9 @@
+# Local data and workout backups
+*.json
+*.jsonl
+*.csv
+*.zip
+backups/
+exports/
+.DS_Store
+node_modules/
